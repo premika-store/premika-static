@@ -59,6 +59,47 @@ export const getDiscountedPrice = (product) => {
 
 const products = [
    {
+    id: "khushi",
+    name: "Khushi",
+    price: 769,
+    shortDescription:
+      "Khushi is a premium velvet winter kurti featuring adorable collar detailing for a warm and stylish look..",
+    longDescription:
+      "Introducing Khushi, a premium velvet kurti crafted to keep you warm while elevating your winter style. Soft, luxurious, and beautifully tailored, Khushi features charming collar detailing that adds a playful yet elegant touch. Perfect for chilly days, festive gatherings, or cozy outings, this kurti blends comfort, sophistication, and seasonal charm in the most effortless way",
+    images: [
+      "/Khushi/Khushi1.png",
+      "/Khushi/Khushi2.png",
+      "/Khushi/Khushi3.png",
+      "/Khushi/Khushi4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        name: "Tanya",
+        date: "2025-05-14",
+        rating: 5,
+        comment:
+          "Khushi is perfect for winter! The velvet feels so soft and luxurious, and the cute collar makes it look effortlessly stylish.",
+      },
+      {
+        name: "Nisha",
+        date: "2025-06-07",
+        rating: 4,
+        comment:
+          ". A must-have for winter! The fit is great, the fabric is premium, and the collar detailing adds the perfect charm. Totally worth it",
+      },
+    ],
+  },
+   {
     id: "nandini",
     name: "Nandini",
     price: 759,
@@ -2022,47 +2063,6 @@ const products = [
         rating: 4,
         comment:
           ". Ayushi is perfect for both casual and festive wear. The fit is amazing, and the noodle-strap kurti is super comfortable. Totally worth it!",
-      },
-    ],
-  },
-  {
-    id: "khushi",
-    name: "Khushi",
-    price: 769,
-    shortDescription:
-      "Khushi is a premium velvet winter kurti featuring adorable collar detailing for a warm and stylish look..",
-    longDescription:
-      "Introducing Khushi, a premium velvet kurti crafted to keep you warm while elevating your winter style. Soft, luxurious, and beautifully tailored, Khushi features charming collar detailing that adds a playful yet elegant touch. Perfect for chilly days, festive gatherings, or cozy outings, this kurti blends comfort, sophistication, and seasonal charm in the most effortless way",
-    images: [
-      "/Khushi/Khushi1.png",
-      "/Khushi/Khushi2.png",
-      "/Khushi/Khushi3.png",
-      "/Khushi/Khushi4.png",
-    ],
-    category: "clothing",
-    inStock: true,
-    sizes: [
-      { label: "XXS", inStock: true },
-      { label: "XS", inStock: true },
-      { label: "S", inStock: true },
-      { label: "M", inStock: true },
-      { label: "L", inStock: true },
-      { label: "XL", inStock: true },
-    ],
-    reviews: [
-      {
-        name: "Tanya",
-        date: "2025-05-14",
-        rating: 5,
-        comment:
-          "Khushi is perfect for winter! The velvet feels so soft and luxurious, and the cute collar makes it look effortlessly stylish.",
-      },
-      {
-        name: "Nisha",
-        date: "2025-06-07",
-        rating: 4,
-        comment:
-          ". A must-have for winter! The fit is great, the fabric is premium, and the collar detailing adds the perfect charm. Totally worth it",
       },
     ],
   },
