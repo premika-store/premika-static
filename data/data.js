@@ -102,49 +102,6 @@ const products = [
     ],
   },
   {
-    id: "lavya",
-    name: "Lavya",
-    price: 659,
-    shortDescription:
-      "Lavya is a beautiful magenta pink kurti crafted in pure chiffon with a double lining, featuring a vibrant Jaipuri-inspired print, a stylish halter neckline and an elasticated corset-style back for a flattering fit.",
-    longDescription:
-      "Lavya is a perfect blend of traditional prints and contemporary styling. Crafted in pure chiffon with a comfortable double lining, this magenta pink kurti features a beautiful Jaipuri-inspired print, a statement halter neckline and an elasticated back with corset detailing. Designed to make a statement, Lavya brings together effortless comfort and a playful ethnic charm.",
-    images: [
-      "/Lavya/Lavya1.png",
-      "/Lavya/Lavya2.png",
-      "/Lavya/Lavya3.png",
-      "/Lavya/Lavya4.png",
-    ],
-    category: "clothing",
-    inStock: true,
-    sizes: [
-      { label: "XXS", inStock: true },
-      { label: "XS", inStock: true },
-      { label: "S", inStock: true },
-      { label: "M", inStock: true },
-      { label: "L", inStock: true },
-      { label: "XL", inStock: true },
-    ],
-    reviews: [
-      {
-        comment:
-          "The colour is even prettier in person! Loved the print and the halter-neck design.",
-      },
-      {
-        comment:
-          "Such a beautiful kurti. The chiffon fabric feels lovely and the fit is amazing.",
-      },
-      {
-        comment:
-          "Absolutely loved the back detailing. It gives the kurti such a unique look!",
-      },
-      {
-        comment:
-          "The magenta colour and Jaipuri print are such a beautiful combination. Definitely worth it!",
-      },
-    ],
-  },
-  {
     id: "vaani",
     name: "Vaani",
     price: 659,
