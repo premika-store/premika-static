@@ -58,6 +58,221 @@ export const getDiscountedPrice = (product) => {
 };
 
 const products = [
+  {
+    id: "noor",
+    name: "Noor",
+    price: 799,
+    shortDescription:
+      "Noor is a Shantoon kurti featuring a beautifully detailed neckline, delicate lace accents and a flattering corset-style back, adding a touch of elegance to a contemporary silhouette.",
+    longDescription:
+      "Noor is a statement kurti crafted in elegant Shantoon fabric, featuring a beautifully designed neckline with intricate detailing and delicate lace accents. The corset-style back adds a flattering fit and a distinctive touch, making it a perfect blend of contemporary style and timeless charm.",
+    images: [
+      "/Noor/Noor1.png",
+      "/Noor/Noor2.png",
+      "/Noor/Noor3.png",
+      "/Noor/Noor4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        comment:
+          "Absolutely loved the detailing! The neckline is so beautiful and the fit is just perfect.",
+      },
+      {
+        comment:
+          "Such a pretty kurti! The fabric feels lovely, and the back design makes it stand out.",
+      },
+      {
+        comment:
+          "Exactly as shown in the pictures. Loved the lace detailing and overall finish.",
+      },
+      {
+        comment:
+          "Elegant, comfortable and so unique. Definitely one of my favourite purchases!",
+      },
+    ],
+  },
+  {
+    id: "lavya",
+    name: "Lavya",
+    price: 659,
+    shortDescription:
+      "Lavya is a beautiful magenta pink kurti crafted in pure chiffon with a double lining, featuring a vibrant Jaipuri-inspired print, a stylish halter neckline and an elasticated corset-style back for a flattering fit.",
+    longDescription:
+      "Lavya is a perfect blend of traditional prints and contemporary styling. Crafted in pure chiffon with a comfortable double lining, this magenta pink kurti features a beautiful Jaipuri-inspired print, a statement halter neckline and an elasticated back with corset detailing. Designed to make a statement, Lavya brings together effortless comfort and a playful ethnic charm.",
+    images: [
+      "/Lavya/Lavya1.png",
+      "/Lavya/Lavya2.png",
+      "/Lavya/Lavya3.png",
+      "/Lavya/Lavya4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        comment:
+          "The colour is even prettier in person! Loved the print and the halter-neck design.",
+      },
+      {
+        comment:
+          "Such a beautiful kurti. The chiffon fabric feels lovely and the fit is amazing.",
+      },
+      {
+        comment:
+          "Absolutely loved the back detailing. It gives the kurti such a unique look!",
+      },
+      {
+        comment:
+          "The magenta colour and Jaipuri print are such a beautiful combination. Definitely worth it!",
+      },
+    ],
+  },
+  {
+    id: "vaani",
+    name: "Vaani",
+    price: 659,
+    shortDescription:
+      "Vaani is a beautiful royal blue kurti crafted in pure chiffon with a double lining, featuring a vibrant Jaipuri-inspired print, a stylish halter neckline and an elasticated corset-style back for a flattering fit.",
+    longDescription:
+      "Vaani is a perfect blend of traditional prints and contemporary styling. Crafted in pure chiffon with a comfortable double lining, this blue kurti features a beautiful Jaipuri-inspired print, a statement halter neckline and an elasticated back with corset detailing. Designed to make a statement, Vaani brings together effortless comfort and a playful ethnic charm.",
+    images: [
+      "/Vaani/Vaani1.png",
+      "/Vaani/Vaani2.png",
+      "/Vaani/Vaani3.png",
+      "/Vaani/Vaani4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        comment:
+          "The colour is even prettier in person! Loved the print and the halter-neck design.",
+      },
+      {
+        comment:
+          "Such a beautiful kurti. The chiffon fabric feels lovely and the fit is amazing.",
+      },
+      {
+        comment:
+          "Absolutely loved the back detailing. It gives the kurti such a unique look!",
+      },
+      {
+        comment:
+          "The colour and Jaipuri print are such a beautiful combination. Definitely worth it!",
+      },
+    ],
+  },
+  {
+    id: "antara",
+    name: "Antara",
+    price: 659,
+    shortDescription:
+      "Antara is a beautiful black georgette kurti featuring a striking red rose print, a pretty statement neckline and a flattering corset-style back. Double-lined for added comfort and a lovely fit.",
+    longDescription:
+      "Antara is a floral statement piece crafted in elegant double-lined georgette fabric. Set against a beautiful black base, it features vibrant red rose prints, a thoughtfully designed neckline and a flattering corset-style back that adds a touch of contemporary charm. A perfect blend of feminine florals and effortless elegance, Antara is made to stand out.",
+    images: [
+      "/Antara/Antara1.png",
+      "/Antara/Antara2.png",
+      "/Antara/Antara3- 11.PNG",
+      "/Antara/Antara4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        comment:
+          "The red roses on black look absolutely gorgeous! Such a pretty kurti.",
+      },
+      {
+        comment:
+          "Loved the neckline and the corset-back detailing. The fit is amazing!",
+      },
+      {
+        comment:
+          "The print is even prettier in person. Perfect for a casual outing or a dinner date.",
+      },
+      {
+        comment:
+          "Such a classy combination of black and red. Absolutely loved it!",
+      },
+    ],
+  },
+  {
+    id: "soumya",
+    name: "Soumya",
+    price: 699,
+    shortDescription:
+      "Soumya is a versatile 2-in-1 piece featuring a stylish halter neckline, a beautiful silhouette and a pretty all-over print. Style it as a kurti or wear it as a dress for two effortlessly chic looks.",
+    longDescription:
+      "Soumya is a versatile 2-in-1 statement piece designed for effortless styling. Featuring a beautiful halter neckline, a flattering silhouette and a pretty all-over print, it gives you the freedom to style it your way. Wear it as a chic kurti or style it as a dress for a completely different look. Two styles, one beautiful outfit!",
+    images: [
+      "/Soumya/Soumya1.png",
+      "/Soumya/Soumya2.png",
+      "/Soumya/Soumya3.png",
+      "/Soumya/Soumya4.png",
+    ],
+    category: "clothing",
+    inStock: true,
+    sizes: [
+      { label: "XXS", inStock: true },
+      { label: "XS", inStock: true },
+      { label: "S", inStock: true },
+      { label: "M", inStock: true },
+      { label: "L", inStock: true },
+      { label: "XL", inStock: true },
+    ],
+    reviews: [
+      {
+        comment:
+          "Absolutely loved the 2-in-1 concept! Looks beautiful both as a kurti and a dress.",
+      },
+      {
+        comment:
+          "The print is so pretty and the halter neck makes it look super stylish.",
+      },
+      {
+        comment:
+          "Such a versatile piece! Perfect for when you want to experiment with your look.",
+      },
+      {
+        comment:
+          "Loved the silhouette and overall design. Definitely a wardrobe favourite!",
+      },
+    ],
+  },
    {
     id: "khushi",
     name: "Khushi",
